@@ -1,0 +1,5 @@
+# httpd runtime dependencies: none.
+# The server is pure Python standard library (Python 3.9+).
+#
+# Development / testing only:
+pytest>=7.0

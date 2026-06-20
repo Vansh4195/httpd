@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>httpd — static demo</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <main>
+    <h1>httpd static file</h1>
+    <p>This page is served from disk with the correct MIME type,
+       <code>ETag</code>, <code>Last-Modified</code>, and
+       <code>Accept-Ranges: bytes</code>.</p>
+    <p>Try a range request:</p>
+    <pre>curl -r 0-99 http://127.0.0.1:8000/assets/big.bin</pre>
+  </main>
+</body>
+</html>
